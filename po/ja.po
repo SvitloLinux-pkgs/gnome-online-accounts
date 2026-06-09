@@ -1,0 +1,1195 @@
+# gnome-online-accounts ja.po.
+# Copyright (C) 2011-2020, 2025 gnome-online-accounts's COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-online-accounts package.
+# Takeshi AIHANA <takeshi.aihana@gmail.com>, 2011.
+# Hajime Taira <htaira@redhat.com>, 2012, 2016.
+# Shuuji Takahashi <shuuji3@gmail.com>, 2012.
+# Noriko Mizumoto <noriko@fedoraproject.org>, 2012.
+# Kusano Takayuki <https://bsky.app/profile/tkusano.jp>, 2012, 2025.
+# Jiro Matsuzawa <jmatsuzawa@gnome.org>, 2013, 2014, 2015.
+# Ikuya Awashiro <ikuya@fruitsbasket.info>, 2014.
+# Kento Tsuji <tuziemon@pclives.org>, 2014.
+# IWAI, Masaharu <iwaim.sub@gmail.com>, 2015.
+# sicklylife <translation@sicklylife.jp>, 2019-2020.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-online-accounts gnome-48\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-online-accounts/"
+"issues\n"
+"POT-Creation-Date: 2025-05-24 21:56+0000\n"
+"PO-Revision-Date: 2020-05-26 23:08+0900\n"
+"Last-Translator: Kusano Takayuki <https://bsky.app/profile/tkusano.jp>\n"
+"Language-Team: Japanese <https://l10n.gnome.org/teams/ja/>\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 1.8.6\n"
+
+#: data/org.gnome.online-accounts.gschema.xml:6
+msgid "List of providers that are allowed to be loaded"
+msgstr "読み込みが許可されているプロバイダーのリスト"
+
+#: data/org.gnome.online-accounts.gschema.xml:7
+msgid ""
+"A list of strings representing the providers that are allowed to be loaded "
+"(default: 'all'). This is only evaluated on startup. Deprecated: use "
+"goa.conf in the system config directory instead, with a key [providers] "
+"enable=all instead. The key is comma-separated list of the provider names."
+msgstr ""
+"読み込みが許可されているプロバイダーを表す文字列のリスト (デフォルト: "
+"'all')。起動時にのみ評価されます。非推奨: 代わりにシステム設定ディレクトリの "
+"goa.conf を使用し、キー [providers] enable=all を使用すること。キーはプロバイ"
+"ダー名のカンマ区切りリストです。"
+
+#. TODO: more specific
+#: src/daemon/goadaemon.c:1162 src/daemon/goadaemon.c:1482
+#, c-format
+msgid "Failed to find a provider for: %s"
+msgstr "次のプロバイダーが見つかりません: %s"
+
+#: src/daemon/goadaemon.c:1425
+msgid "IsLocked property is set for account"
+msgstr "IsLocked プロパティがアカウントに設定されています"
+
+#. TODO: more specific
+#: src/daemon/goadaemon.c:1470
+msgid "ProviderType property is not set for account"
+msgstr "ProviderType プロパティがアカウントに設定されていません"
+
+#: src/daemon/goadaemon.c:1632
+#, c-format
+msgid "Failed to sign in to “%s”"
+msgstr "“%s” へのサインインに失敗しました"
+
+#: src/daemon/goadaemon.c:1637
+msgid "Failed to sign in to multiple accounts"
+msgstr "複数のアカウントへのサインインに失敗しました"
+
+#: src/daemon/goadaemon.c:1646
+msgid "Online Accounts"
+msgstr "オンラインアカウント"
+
+#: src/daemon/goadaemon.c:1649
+msgid "Account Action Required"
+msgstr "アカウントのアクションが必要です"
+
+#. TODO: more specific
+#: src/goabackend/goadavclient.c:1202 src/goabackend/goaimapauthlogin.c:104
+#: src/goabackend/goasmtpauth.c:102 src/goabackend/goautils.c:802
+msgid "Authentication failed"
+msgstr "認証失敗"
+
+#: src/goabackend/goadavclient.c:1209
+msgid "Cannot find WebDAV endpoint"
+msgstr "WebDAV エンドポイントが見つかりませんでした"
+
+#: src/goabackend/goadavclient.c:1311 src/goabackend/goawebdavprovider.c:648
+#, c-format
+msgid "Invalid URI: %s"
+msgstr "無効な URI: %s"
+
+#. TODO: more specific
+#: src/goabackend/goaewsclient.c:278
+msgid "Failed to parse autodiscover response XML"
+msgstr "自動検出の応答 XML の解析に失敗しました"
+
+#. TODO: more specific
+#. Translators: the parameter is an XML element name.
+#: src/goabackend/goaewsclient.c:289 src/goabackend/goaewsclient.c:304
+#: src/goabackend/goaewsclient.c:319
+#, c-format
+msgid "Failed to find “%s” element"
+msgstr "“%s”エレメントの検出に失敗しました"
+
+#. TODO: more specific
+#: src/goabackend/goaewsclient.c:340
+msgid "Failed to find ASUrl in autodiscover response"
+msgstr "自動検出の応答内での ASUrl の検出に失敗しました"
+
+#: src/goabackend/goaexchangeprovider.c:52
+msgid "Microsoft Exchange"
+msgstr "Microsoft Exchange"
+
+#. Translators: the first %s is the username
+#. * (eg., debarshi.ray@gmail.com or rishi), and the
+#. * (%s, %d) is the error domain and code.
+#.
+#: src/goabackend/goaexchangeprovider.c:258
+#: src/goabackend/goawebdavprovider.c:304
+#, c-format
+msgid "Invalid password with username “%s” (%s, %d): "
+msgstr "ユーザー名“%s”のパスワードが不正です (%s, %d): "
+
+#. provider name
+#: src/goabackend/goaexchangeprovider.c:389
+msgid ""
+"Connect to a Microsoft Exchange provider to access calendars, contacts and "
+"files"
+msgstr ""
+"Microsoft Exchange プロバイダーに接続して、カレンダー、連絡先、ファイルにアク"
+"セスします"
+
+#: src/goabackend/goaexchangeprovider.c:392
+#: src/goabackend/goaimapsmtpprovider.c:701
+msgid "_Email"
+msgstr "メール(_E)"
+
+#: src/goabackend/goaexchangeprovider.c:393
+#: src/goabackend/goafedoraprovider.c:171
+#: src/goabackend/goaimapsmtpprovider.c:702
+#: src/goabackend/goaimapsmtpprovider.c:745
+#: src/goabackend/goaimapsmtpprovider.c:789
+#: src/goabackend/goawebdavprovider.c:408
+msgid "_Password"
+msgstr "パスワード(_P)"
+
+#: src/goabackend/goaexchangeprovider.c:394
+msgid ""
+"Exchange account details will be auto-detected from your email address when "
+"possible"
+msgstr ""
+"Exchange アカウントの詳細は、可能な場合はメールアドレスから自動検出されます"
+
+#: src/goabackend/goaexchangeprovider.c:405
+msgid "Account Details"
+msgstr "アカウントの詳細"
+
+#: src/goabackend/goaexchangeprovider.c:406
+#: src/goabackend/goafedoraprovider.c:170
+#: src/goabackend/goaimapsmtpprovider.c:744
+#: src/goabackend/goaimapsmtpprovider.c:788
+#: src/goabackend/goawebdavprovider.c:407
+msgid "User_name"
+msgstr "ユーザー名(_N)"
+
+#: src/goabackend/goaexchangeprovider.c:407
+msgid "_Domain"
+msgstr "ドメイン(_D)"
+
+#: src/goabackend/goaexchangeprovider.c:408
+msgid "Example domain: example.com"
+msgstr "ドメインの例: example.com"
+
+#: src/goabackend/goafedoraprovider.c:51
+msgid "Fedora"
+msgstr "Fedora"
+
+#: src/goabackend/goafedoraprovider.c:167
+#: src/goabackend/goakerberosprovider.c:598
+msgid "Access restricted web and network resources for your organization"
+msgstr "自組織の制限された Web およびネットワークリソースにアクセスします"
+
+#: src/goabackend/goafedoraprovider.c:339
+#, c-format
+msgid "Failed to get principal from user name “%s”"
+msgstr "ユーザー名“%s”からプリンシパルを取得できませんでした"
+
+#: src/goabackend/goagoogleprovider.c:57
+msgid "Google"
+msgstr "Google"
+
+#: src/goabackend/goagoogleprovider.c:211
+#: src/goabackend/goamsgraphprovider.c:184
+#: src/goabackend/goawindowsliveprovider.c:163
+#, c-format
+msgid ""
+"Expected status 200 when requesting your identity, instead got status %d (%s)"
+msgstr ""
+"識別子を要求した時に返されるステータスは 200 を期待していましたが、代わりに受"
+"け取ったステータスは %d (%s) でした"
+
+#. TODO: more specific
+#: src/goabackend/goagoogleprovider.c:230
+#: src/goabackend/goagoogleprovider.c:241
+#: src/goabackend/goamsgraphprovider.c:203
+#: src/goabackend/goamsgraphprovider.c:214
+#: src/goabackend/goamsgraphprovider.c:227
+#: src/goabackend/goamsgraphprovider.c:252
+#: src/goabackend/goaoauth2provider.c:686
+#: src/goabackend/goaoauth2provider.c:743
+#: src/goabackend/goaoauth2provider.c:773
+#: src/goabackend/goaoauth2provider.c:784 src/goabackend/goautils.c:136
+#: src/goabackend/goawindowsliveprovider.c:182
+#: src/goabackend/goawindowsliveprovider.c:193
+#: src/goabackend/goawindowsliveprovider.c:202
+#: src/goabackend/goawindowsliveprovider.c:215
+msgid "Could not parse response"
+msgstr "応答を解析できませんでした"
+
+#. TODO: more specific
+#: src/goabackend/goaimapauthlogin.c:84 src/goabackend/goaoauth2provider.c:1284
+#: src/goabackend/goasmtpauth.c:149
+msgid "Service not available"
+msgstr "サービスが利用できません"
+
+#: src/goabackend/goaimapauthlogin.c:166 src/goabackend/goasmtpauth.c:625
+msgid "Server does not support STARTTLS"
+msgstr "サーバーが STARTTLS をサポートしていません"
+
+#: src/goabackend/goaimapsmtpprovider.c:55
+msgid "IMAP and SMTP"
+msgstr "IMAP と SMTP"
+
+#. Translators: the first %s is a field name. The
+#. * second %s is the IMAP
+#. * username (eg., rishi), and the (%s, %d)
+#. * is the error domain and code.
+#.
+#. Translators: the first %s is a field name. The
+#. * second %s is the SMTP
+#. * username (eg., rishi), and the (%s, %d)
+#. * is the error domain and code.
+#.
+#: src/goabackend/goaimapsmtpprovider.c:320
+#: src/goabackend/goaimapsmtpprovider.c:369
+#, c-format
+msgid "Invalid %s with username “%s” (%s, %d): "
+msgstr "ユーザー名“%2$s”の %1$s が不正です (%3$s, %4$d): "
+
+#: src/goabackend/goaimapsmtpprovider.c:566
+#: src/goabackend/goaimapsmtpprovider.c:589
+#: src/goabackend/goaimapsmtpprovider.c:724
+#: src/goabackend/goaimapsmtpprovider.c:765
+#: src/goabackend/goaimapsmtpprovider.c:809
+msgid "Auto-detected"
+msgstr "自動生成"
+
+#: src/goabackend/goaimapsmtpprovider.c:618
+msgid "Unable to auto-detect IMAP and SMTP settings"
+msgstr "IMAP と SMTP の設定を自動検出できませんでした"
+
+#: src/goabackend/goaimapsmtpprovider.c:689
+msgid "STARTTLS after connecting"
+msgstr "接続後に STARTTLS"
+
+#. GOA_TLS_TYPE_STARTTLS
+#: src/goabackend/goaimapsmtpprovider.c:690
+msgid "SSL on a dedicated port"
+msgstr "専用のポートで SSL"
+
+#: src/goabackend/goaimapsmtpprovider.c:695
+#: src/goabackend/goaimapsmtpprovider.c:1435
+msgid "Email"
+msgstr "メール"
+
+#: src/goabackend/goaimapsmtpprovider.c:696
+msgid "Connect to an email account"
+msgstr "メールアカウントに接続します"
+
+#: src/goabackend/goaimapsmtpprovider.c:700
+msgid "_Name"
+msgstr "名前(_N)"
+
+#: src/goabackend/goaimapsmtpprovider.c:703
+msgid ""
+"IMAP and SMTP details will be auto-detected from your service provider when "
+"possible"
+msgstr ""
+"IMAP と SMTP の詳細は、可能な場合はサービスプロバイダーから自動検出されます"
+
+#. IMAP
+#: src/goabackend/goaimapsmtpprovider.c:742
+msgid "IMAP Settings"
+msgstr "IMAP の設定"
+
+#: src/goabackend/goaimapsmtpprovider.c:743
+msgid "IMAP _Server"
+msgstr "IMAP サーバー(_S)"
+
+#: src/goabackend/goaimapsmtpprovider.c:754
+#: src/goabackend/goaimapsmtpprovider.c:798
+msgid "Encryption"
+msgstr "暗号化"
+
+#: src/goabackend/goaimapsmtpprovider.c:779
+msgid "Example server: imap.example.com"
+msgstr "サーバーの例: imap.example.com"
+
+#. SMTP
+#: src/goabackend/goaimapsmtpprovider.c:786
+msgid "SMTP Settings"
+msgstr "SMTP の設定"
+
+#: src/goabackend/goaimapsmtpprovider.c:787
+msgid "SMTP _Server"
+msgstr "SMTP サーバー(_S)"
+
+#: src/goabackend/goaimapsmtpprovider.c:823
+msgid "Example server: smtp.example.com"
+msgstr "サーバーの例: smtp.example.com"
+
+#: src/goabackend/goaimapsmtpprovider.c:1426
+msgid "Name"
+msgstr "名前"
+
+#: src/goabackend/goaimapsmtpprovider.c:1452
+msgid "IMAP"
+msgstr "IMAP"
+
+#: src/goabackend/goaimapsmtpprovider.c:1470
+msgid "SMTP"
+msgstr "SMTP"
+
+#: src/goabackend/goakerberosprovider.c:80
+msgid "Kerberos"
+msgstr "Kerberos"
+
+#: src/goabackend/goakerberosprovider.c:425
+msgid "Operation was cancelled"
+msgstr "処理はキャンセルされました"
+
+#: src/goabackend/goakerberosprovider.c:469
+#: src/goaidentity/goaidentityservice.c:1114
+msgid "Log In to Realm"
+msgstr "レルムへのログイン"
+
+#: src/goabackend/goakerberosprovider.c:470
+msgid "Please enter your password below."
+msgstr "以下にパスワードを入力してください。"
+
+#: src/goabackend/goakerberosprovider.c:471
+msgid "Remember this password"
+msgstr "このパスワードを記憶する"
+
+#: src/goabackend/goakerberosprovider.c:601
+msgid "_Principal"
+msgstr "プリンシパル(_P)"
+
+#: src/goabackend/goakerberosprovider.c:602
+msgid "Example principal: user@EXAMPLE.COM"
+msgstr "プリンシパルの例: user@EXAMPLE.COM"
+
+#: src/goabackend/goakerberosprovider.c:1308
+msgid "Ticketing is disabled for account"
+msgstr "このアカウントのチケッティングは無効化されています"
+
+#: src/goabackend/goakerberosprovider.c:1331
+#, c-format
+msgid "Could not find saved credentials for principal “%s” in keyring"
+msgstr "キーリングにユーザー“%s”用に保存した証明書が見つかりませんでした"
+
+#: src/goabackend/goakerberosprovider.c:1345
+#, c-format
+msgid "Did not find password for principal “%s” in credentials"
+msgstr "証明書の中にユーザー“%s”のパスワードが見つかりませんでした"
+
+#: src/goabackend/goakerberosprovider.c:1527
+msgid "Identity service returned invalid key"
+msgstr "アイデンティティサーバーより無効なキーが返されました"
+
+#: src/goabackend/goamailclient.c:853
+#, c-format
+msgid "Invalid email address “%s”"
+msgstr "無効なメールアドレス “%s”"
+
+#: src/goabackend/goamsgraphprovider.c:64
+msgid "Microsoft 365"
+msgstr "Microsoft 365"
+
+#. provider name
+#: src/goabackend/goamsgraphprovider.c:486
+msgid "Connect to Microsoft 365 to access email, calendars, contacts and files"
+msgstr ""
+"メール、カレンダー、連絡先、ファイルにアクセスするために Microsoft 365 に接続"
+"します"
+
+#: src/goabackend/goamsgraphprovider.c:490
+msgid "Use Organization Account"
+msgstr "組織アカウントを使用する"
+
+#: src/goabackend/goamsgraphprovider.c:491
+msgid "Connect using details from an organization or developer account"
+msgstr "組織または開発者アカウントの詳細を使用して接続します"
+
+#. Translators: See https://learn.microsoft.com/globalization/reference/microsoft-terminology
+#: src/goabackend/goamsgraphprovider.c:498
+msgid "Enter the details provided by your organization"
+msgstr "組織から提供された詳細を入力してください"
+
+#: src/goabackend/goamsgraphprovider.c:500
+msgid "_Client ID (Optional)"
+msgstr "クライアント ID (オプション)(_C)"
+
+#. Translators: See https://learn.microsoft.com/globalization/reference/microsoft-terminology
+#: src/goabackend/goamsgraphprovider.c:502
+msgid "_Tenant ID"
+msgstr "テナント ID (_T)"
+
+#: src/goabackend/goamsgraphprovider.c:503
+msgid "Example ID: 00000000-0000-0000-0000-000000000000"
+msgstr "ID の例: 00000000-0000-0000-0000-000000000000"
+
+#: src/goabackend/goamsgraphprovider.c:529
+#: src/goabackend/goaoauth2provider.c:1025
+#: src/goabackend/goaproviderdialog.c:840
+msgid "_Sign In…"
+msgstr "サインイン(_S)…"
+
+#: src/goabackend/goamsgraphprovider.c:537
+#: src/goabackend/goaoauth2provider.c:1033
+msgid "_Copy Link"
+msgstr "リンクをコピー(_C)"
+
+#: src/goabackend/goamsgraphprovider.c:550
+#: src/goabackend/goaoauth2provider.c:1043
+msgid "Copy the authorization URL to continue with a specific web browser."
+msgstr "承認 URL をコピーして、特定の Web ブラウザーで続行します。"
+
+#: src/goabackend/goaoauth2provider.c:708
+#: src/goabackend/goaoauth2provider.c:926
+#, c-format
+msgid "Authorization response: %s"
+msgstr "認証の応答: %s"
+
+#: src/goabackend/goaoauth2provider.c:719
+#, c-format
+msgid ""
+"Expected status 200 when requesting access token, instead got status %d (%s)"
+msgstr ""
+"token を要求した時に返されるステータスは 200 を期待していましたが、代わりに受"
+"け取ったステータスは %d (%s) でした"
+
+#: src/goabackend/goaoauth2provider.c:863
+msgid "Authorization response: "
+msgstr "認証の応答: "
+
+#: src/goabackend/goaoauth2provider.c:934
+msgid "Failed to authenticate"
+msgstr "認証に失敗しました"
+
+#: src/goabackend/goaoauth2provider.c:970
+msgid "Error getting an Access Token: "
+msgstr "アクセス用トークンの取得エラー: "
+
+#: src/goabackend/goaoauth2provider.c:986
+msgid "Error getting identity: "
+msgstr "識別情報の取得中にエラー発生: "
+
+#: src/goabackend/goaoauth2provider.c:1016
+#, c-format
+msgid "Sign in to %s with your browser"
+msgstr "ブラウザーで %s にサインインします"
+
+#: src/goabackend/goaoauth2provider.c:1554
+#: src/goabackend/goaoauth2provider.c:1726
+msgid "Copied to clipboard"
+msgstr "クリップボードにコピーしました"
+
+#: src/goabackend/goaoauth2provider.c:1677
+#, c-format
+msgid "Was asked to log in as %s, but logged in as %s"
+msgstr "%s でログインしたものの最終的に %s でのログインになりました"
+
+#: src/goabackend/goaoauth2provider.c:1920
+msgid "Credentials do not contain access_token"
+msgstr "証明書に access_token が含まれていません"
+
+#: src/goabackend/goaoauth2provider.c:1964
+#, c-format
+msgid "Failed to refresh access token (%s, %d): "
+msgstr "アクセス用トークン (%s, %d) の更新エラー: "
+
+#: src/goabackend/goaowncloudprovider.c:55
+msgid "Nextcloud"
+msgstr "Nextcloud"
+
+#: src/goabackend/goaprovider.c:118
+msgid "_Mail"
+msgstr "メール(_M)"
+
+#: src/goabackend/goaprovider.c:123
+msgid "Cale_ndar"
+msgstr "カレンダー(_N)"
+
+#: src/goabackend/goaprovider.c:128
+msgid "_Contacts"
+msgstr "連絡先(_C)"
+
+#: src/goabackend/goaprovider.c:133
+msgid "C_hat"
+msgstr "チャット(_H)"
+
+#: src/goabackend/goaprovider.c:138
+msgid "_Documents"
+msgstr "ドキュメント(_D)"
+
+#: src/goabackend/goaprovider.c:143
+msgid "M_usic"
+msgstr "音楽(_U)"
+
+#: src/goabackend/goaprovider.c:148
+msgid "_Photos"
+msgstr "写真(_P)"
+
+#: src/goabackend/goaprovider.c:153
+msgid "_Files"
+msgstr "ファイル(_F)"
+
+#: src/goabackend/goaprovider.c:158
+msgid "Network _Resources"
+msgstr "ネットワークリソース(_R)"
+
+#: src/goabackend/goaprovider.c:163
+msgid "_Read Later"
+msgstr "あとで読む(_R)"
+
+#: src/goabackend/goaprovider.c:168
+msgid "Prin_ters"
+msgstr "プリンター(_T)"
+
+#: src/goabackend/goaprovider.c:173
+msgid "_Maps"
+msgstr "地図(_M)"
+
+#: src/goabackend/goaprovider.c:178
+msgid "T_o Do"
+msgstr "To Do(_O)"
+
+#: src/goabackend/goaprovider.c:1066
+msgid "Account is disabled"
+msgstr "アカウントが無効です"
+
+#: src/goabackend/goaprovider.c:1079
+msgid "Unknown error"
+msgstr "不明なエラーです"
+
+#: src/goabackend/goaprovider.c:1098
+#, c-format
+msgid "ensure_credentials_sync is not implemented on type %s"
+msgstr "%s では ensure_credentials_sync は未だ利用できません"
+
+#. Translators: this is the title of the "Add Account" and "Refresh
+#. * Account" dialogs. The %s is the name of the provider. eg.,
+#. * 'Google'.
+#.
+#: src/goabackend/goaproviderdialog.c:183
+#, c-format
+msgid "%s Account"
+msgstr "%s アカウント"
+
+#: src/goabackend/goaproviderdialog.c:627
+msgid "Remove this Account?"
+msgstr "このアカウントを削除しますか?"
+
+#: src/goabackend/goaproviderdialog.c:628
+msgid ""
+"If you remove this Online Account you will have to connect to it again to "
+"use it with apps and services."
+msgstr ""
+"このオンラインアカウントを削除すると、アプリやサービスで使用するには再度接続"
+"する必要があります。"
+
+#: src/goabackend/goaproviderdialog.c:630
+msgid "_Cancel"
+msgstr "キャンセル(_C)"
+
+#: src/goabackend/goaproviderdialog.c:631
+msgid "_Remove"
+msgstr "削除(_R)"
+
+#: src/goabackend/goaproviderdialog.c:767
+msgid "An account with that name already exists"
+msgstr "その名前のアカウントは、すでに使用されています"
+
+#: src/goabackend/goaproviderdialog.c:839
+msgid "Sign in to reconnect to this account"
+msgstr "このアカウントに接続するにはサインインしてください"
+
+#: src/goabackend/goaproviderdialog.c:868
+msgid "_Account Name"
+msgstr "アカウント名(_A)"
+
+#: src/goabackend/goaproviderdialog.c:940
+msgid "_Remove…"
+msgstr "削除(_R)…"
+
+#: src/goabackend/goaproviderdialog.c:1036
+msgid "_Sign In"
+msgstr "サインイン(_S)"
+
+#: src/goabackend/goaproviderdialog.c:1098
+msgid "_Try Again"
+msgstr "やり直す(_T)"
+
+#: src/goabackend/goaproviderdialog.c:1102
+msgid "_Ignore"
+msgstr "無視する(_I)"
+
+#: src/goabackend/goaproviderdialog.c:1374
+msgid "Dialog was dismissed"
+msgstr "ダイアログが閉じられました"
+
+#. TODO: more specific
+#: src/goabackend/goasmtpauth.c:164
+msgid "TLS not available"
+msgstr "TLS が利用できません"
+
+#: src/goabackend/goasmtpauth.c:492
+msgid "Unknown authentication mechanism"
+msgstr "不明な認証メカニズム"
+
+#: src/goabackend/goautils.c:80
+#, c-format
+msgid "A %s account already exists for %s"
+msgstr "%s アカウントは、すでに %s に使用されています"
+
+#. TODO: more specific
+#: src/goabackend/goautils.c:193
+msgid "Failed to delete credentials from the keyring"
+msgstr "キーリングから証明書の削除に失敗しました"
+
+#. TODO: more specific
+#: src/goabackend/goautils.c:241
+msgid "Failed to retrieve credentials from the keyring"
+msgstr "キーリングから証明書の取得に失敗しました"
+
+#. TODO: more specific
+#: src/goabackend/goautils.c:251
+msgid "No credentials found in the keyring"
+msgstr "キーリングに証明書が見つかりませんでした"
+
+#: src/goabackend/goautils.c:264
+msgid "Error parsing result obtained from the keyring: "
+msgstr "キーリングから取得した結果の解析に失敗しました: "
+
+#. Translators: The %s is the type of the provider, e.g. 'google' or 'yahoo'
+#: src/goabackend/goautils.c:305
+#, c-format
+msgid "GOA %s credentials for identity %s"
+msgstr "GOA の %s は %s を正しく認識しました"
+
+#. TODO: more specific
+#: src/goabackend/goautils.c:322
+msgid "Failed to store credentials in the keyring"
+msgstr "キーリングへの証明書の保存に失敗しました"
+
+#: src/goabackend/goautils.c:790
+msgid "Not supported"
+msgstr "サポートされていません"
+
+#: src/goabackend/goautils.c:794
+msgid "Not found"
+msgstr "見つかりません"
+
+#: src/goabackend/goautils.c:808
+#, c-format
+msgid "Code: %u — Unexpected response from server"
+msgstr "コード: %u — サーバーからの予期しない応答"
+
+#: src/goabackend/goautils.c:833
+msgid "The signing certificate authority is not known."
+msgstr "署名している認証局が未知です。"
+
+#: src/goabackend/goautils.c:837
+msgid ""
+"The certificate does not match the expected identity of the site that it was "
+"retrieved from."
+msgstr "証明書が予期した取得サイトの識別情報と一致しません。"
+
+#: src/goabackend/goautils.c:842
+msgid "The certificate’s activation time is still in the future."
+msgstr "証明書の発効時刻が未来になっています。"
+
+#: src/goabackend/goautils.c:846
+msgid "The certificate has expired."
+msgstr "証明書の有効期限が切れています。"
+
+#: src/goabackend/goautils.c:850
+msgid "The certificate has been revoked."
+msgstr "証明書が失効しています。"
+
+#: src/goabackend/goautils.c:854
+msgid "The certificate’s algorithm is considered insecure."
+msgstr "証明書のアルゴリズムは安全ではないものと見なされています。"
+
+#: src/goabackend/goautils.c:860
+msgid "Invalid certificate."
+msgstr "不正な証明書です。"
+
+#. TODO: more specific
+#: src/goabackend/goautils.c:895
+#, c-format
+msgid "Did not find %s with identity “%s” in credentials"
+msgstr "資格情報に識別子“%2$s”の %1$s が見つかりませんでした"
+
+#: src/goabackend/goawebdavprovider.c:399
+msgid "Calendar, Contacts and Files"
+msgstr "カレンダー、連絡先、ファイル"
+
+#: src/goabackend/goawebdavprovider.c:400
+msgid ""
+"Add a calendar, contacts and files account by entering your WebDAV server "
+"and account details"
+msgstr ""
+"WebDAV サーバーとアカウントの詳細を入力して、カレンダー、連絡先、ファイルのア"
+"カウントを追加します"
+
+#: src/goabackend/goawebdavprovider.c:403
+msgid "_Server Address"
+msgstr "サーバーのアドレス(_S)"
+
+#: src/goabackend/goawebdavprovider.c:404
+msgid "Examples: example.com, 192.168.0.82"
+msgstr "例: example.com, 192.168.0.82"
+
+#: src/goabackend/goawebdavprovider.c:414
+msgid "Server Addresses (Optional)"
+msgstr "サーバーのアドレス (オプション)"
+
+#: src/goabackend/goawebdavprovider.c:415
+msgid "Files"
+msgstr "ファイル"
+
+#: src/goabackend/goawebdavprovider.c:416
+msgid "Calendar (CalDAV)"
+msgstr "カレンダー (CalDAV)"
+
+#: src/goabackend/goawebdavprovider.c:417
+msgid "Contacts (CardDAV)"
+msgstr "連絡先 (CardDAV)"
+
+#: src/goabackend/goawindowsliveprovider.c:56
+msgid "Microsoft"
+msgstr "Microsoft"
+
+#: src/goaidentity/goaidentityservice.c:564
+msgid "Initial secret key is invalid"
+msgstr "初期設定のシークレットキーが無効です"
+
+#. TODO: more specific
+#: src/goaidentity/goaidentityservice.c:786
+#, c-format
+msgid "Couldn't get GoaObject for object path %s"
+msgstr "オブジェクトパス %s の GoaObject を取得できませんでした"
+
+#: src/goaidentity/goaidentityservice.c:1119
+#, c-format
+msgid "The network realm %s needs some information to sign you in."
+msgstr ""
+"ネットワークレルム %s にサインインを行うには、 何らかの情報を与える必要があり"
+"ます。"
+
+#: src/goaidentity/goakerberosidentity.c:293
+#: src/goaidentity/goakerberosidentity.c:301
+#: src/goaidentity/goakerberosidentity.c:695
+msgid "Could not find identity in credential cache: "
+msgstr "証明書キャッシュに識別情報が見つかりませんでした: "
+
+#: src/goaidentity/goakerberosidentity.c:707
+msgid "Could not find identity credentials in cache: "
+msgstr "キャッシュに識別情報の証明書が見つかりませんでした: "
+
+#: src/goaidentity/goakerberosidentity.c:751
+msgid "Could not sift through identity credentials in cache: "
+msgstr "キャッシュにある識別情報の証明書の選別ができませんでした: "
+
+#: src/goaidentity/goakerberosidentity.c:763
+msgid "Could not finish up sifting through identity credentials in cache: "
+msgstr "キャッシュにある識別情報の証明書の選別を終了できませんでした: "
+
+#: src/goaidentity/goakerberosidentity.c:1406
+msgid "No associated identification found"
+msgstr "関連のある ID が見つかりませんでした"
+
+#: src/goaidentity/goakerberosidentity.c:1535
+msgid "Could not create credential cache: "
+msgstr "証明書キャッシュを作成できませんでした: "
+
+#: src/goaidentity/goakerberosidentity.c:1575
+msgid "Could not initialize credentials cache: "
+msgstr "証明書用キャッシュを初期化できませんでした: "
+
+#: src/goaidentity/goakerberosidentity.c:1588
+msgid "Could not store new credentials in credentials cache: "
+msgstr "証明書用キャッシュに新しい証明書を保存できませんでした: "
+
+#: src/goaidentity/goakerberosidentity.c:1824
+msgid "Not signed in"
+msgstr "サインインされていません"
+
+#: src/goaidentity/goakerberosidentity.c:1837
+msgid "Could not get the default principal: "
+msgstr "デフォルトのプリンシパルを取得できませんでした: "
+
+#: src/goaidentity/goakerberosidentity.c:1850
+#, c-format
+msgid "Could not get renewed credentials from the KDC for identity %s: "
+msgstr "識別情報 %s の KDC から更新された証明書を取得できませんでした: "
+
+#: src/goaidentity/goakerberosidentity.c:1898
+msgid "Could not erase identity: "
+msgstr "識別情報を消去できませんでした: "
+
+#: src/goaidentity/goakerberosidentitymanager.c:955
+msgid "Could not find identity"
+msgstr "識別情報が見つかりませんでした"
+
+#: src/goaidentity/goakerberosidentitymanager.c:1038
+msgid "Could not create credential cache for identity"
+msgstr "識別情報用の証明書キャッシュを作成できませんでした"
+
+#: src/goaidentity/goalinuxnotificationstream.c:58
+#, c-format
+msgid "Error closing file descriptor: %s"
+msgstr "ファイルディスクリプタを閉じる際にエラーが発生しました: %s"
+
+#~ msgid "_Custom"
+#~ msgstr "カスタム(_C)"
+
+#~ msgid "C_onnect"
+#~ msgstr "接続(_O)"
+
+#~ msgid "Connecting…"
+#~ msgstr "接続中…"
+
+#, c-format
+#~ msgid "Dialog was dismissed (%s, %d): "
+#~ msgstr "ダイアログが閉じられました (%s, %d): "
+
+#~ msgid "Error connecting to Microsoft Exchange server"
+#~ msgstr "Microsoft Exchange サーバーへの接続に失敗しました"
+
+#~ msgid "Facebook"
+#~ msgstr "Facebook"
+
+#~ msgid "Error connecting to Fedora"
+#~ msgstr "Fedora への接続に失敗しました"
+
+#~ msgid "Flickr"
+#~ msgstr "Flickr"
+
+#~ msgid "Your system time is invalid. Check your date and time settings."
+#~ msgstr ""
+#~ "お使いのシステムの時刻が正しくありません。日付と時刻の設定を確認してくださ"
+#~ "い。"
+
+#~ msgid "Foursquare"
+#~ msgstr "Foursquare"
+
+#~ msgid "Server does not support PLAIN"
+#~ msgstr "サーバーが PLAIN をサポートしていません"
+
+#~ msgid "None"
+#~ msgstr "なし"
+
+#~ msgid "_Forward"
+#~ msgstr "次へ(_F)"
+
+#~ msgid "Error connecting to IMAP server"
+#~ msgstr "IMAP サーバーへの接続に失敗しました"
+
+#~ msgid "Error connecting to SMTP server"
+#~ msgstr "SMTP サーバーへの接続に失敗しました"
+
+#~ msgid "Enterprise Login (Kerberos)"
+#~ msgstr "企業向けログイン (Kerberos)"
+
+#~ msgid "Error connecting to enterprise identity server"
+#~ msgstr "企業アイデンティティサーバーへの接続中にエラーが発生しました"
+
+#~ msgid "Last.fm"
+#~ msgstr "Last.fm"
+
+#~ msgid "Error connecting to Last.fm"
+#~ msgstr "Last.fm への接続に失敗しました"
+
+#~ msgid "Media Server"
+#~ msgstr "メディアサーバー"
+
+#~ msgid ""
+#~ "Personal content can be added to your applications through a media server "
+#~ "account."
+#~ msgstr ""
+#~ "メディアサーバーのアカウントを通じて個人のコンテンツをお使いのアプリケー"
+#~ "ションに追加できます。"
+
+#~ msgid "Available Media Servers"
+#~ msgstr "利用できるメディアサーバー"
+
+#~ msgid "No media servers found"
+#~ msgstr "メディアサーバーが見つかりませんでした"
+
+#~ msgid "Missing access_token or access_token_secret headers in response"
+#~ msgstr ""
+#~ "受信した応答の中に access_token または access_token_secret のヘッダーがあ"
+#~ "りません"
+
+#~ msgid "Error getting a Request Token: "
+#~ msgstr "リクエスト用トークンの取得エラー: "
+
+#, c-format
+#~ msgid ""
+#~ "Expected status 200 for getting a Request Token, instead got status %d "
+#~ "(%s)"
+#~ msgstr ""
+#~ "リクエスト用トークンの取得で 200 のステータスを期待していましたが、代わり"
+#~ "に受け取ったのは %d (%s) でした"
+
+#~ msgid "Missing request_token or request_token_secret headers in response"
+#~ msgstr ""
+#~ "受信した応答の中に request_token または request_token_secret のヘッダーが"
+#~ "ありません"
+
+#~ msgid "Credentials do not contain access_token or access_token_secret"
+#~ msgstr "証明書に access_token や access_token_secret が含まれていません"
+
+#~ msgid "Error connecting to Nextcloud server"
+#~ msgstr "Nextcloud サーバーへの接続に失敗しました"
+
+#~ msgid "Use for"
+#~ msgstr "用途"
+
+#~ msgid "Error logging into the account"
+#~ msgstr "アカウントへのログインに失敗しました"
+
+#~ msgid "Credentials have expired"
+#~ msgstr "資格情報の有効期限が切れています"
+
+#~ msgid "Cannot resolve hostname"
+#~ msgstr "ホスト名を解決できませんでした"
+
+#~ msgid "Cannot resolve proxy hostname"
+#~ msgstr "プロキシのホスト名を解決できませんでした"
+
+#, c-format
+#~ msgid "Loading “%s”…"
+#~ msgstr "“%s”を読み込み中…"
+
+#~ msgid "Could not renew identity: Not signed in"
+#~ msgstr "識別情報を更新できませんでした: サインインしていません"
+
+#~ msgid "Could not renew identity: "
+#~ msgstr "識別情報を更新できませんでした: "
+
+#~ msgid "Pocket"
+#~ msgstr "Pocket"
+
+#~ msgid "No username or access_token"
+#~ msgstr "ユーザー名かアクセストークンがありません(_T)"
+
+#~ msgid "Enterprise domain or realm name"
+#~ msgstr "企業ドメイン名またはレルム名"
+
+#~ msgid "The domain is not valid"
+#~ msgstr "ドメインが正しくありません"
+
+#~ msgid "ownCloud"
+#~ msgstr "ownCloud"
+
+#~ msgid "org.gnome.OnlineAccounts.Mail is not available"
+#~ msgstr "org.gnome.OnlineAccounts.Mail が利用できません"
+
+#~ msgid "Failed to parse email address"
+#~ msgstr "メールアドレスの解析に失敗しました"
+
+#~ msgid "Cannot do SMTP authentication without a domain"
+#~ msgstr "ドメインなしで SMTP 認証はできません"
+
+#~ msgid "Did not find smtp-password in credentials"
+#~ msgstr "資格情報に SMTP パスワードが見つかりませんでした"
+
+#~ msgid "Cannot do SMTP authentication without a password"
+#~ msgstr "パスワードなしで SMTP 認証はできません"
+
+#~ msgid "Telepathy chat account not found"
+#~ msgstr "Telepathy チャットアカウントが見つかりませんでした"
+
+#~ msgid "Failed to create a user interface for %s"
+#~ msgstr "%s のユーザーインターフェース作成に失敗しました"
+
+#~ msgid "Connection Settings"
+#~ msgstr "接続設定"
+
+#~ msgid "_OK"
+#~ msgstr "_OK"
+
+#~ msgid "Cannot save the connection parameters"
+#~ msgstr "接続パラメーターを保存できません"
+
+#~ msgid "Cannot save your personal information on the server"
+#~ msgstr "個人情報をサーバーに保存できません"
+
+#~ msgid "_Connection Settings"
+#~ msgstr "接続設定(_C)"
+
+#~ msgid "_Personal Details"
+#~ msgstr "個人情報(_P)"
+
+#~ msgid "initial secret passed before secret key exchange"
+#~ msgstr ""
+#~ "シークレットキーの交換が行われる前に初期設定のシークレットが渡されました"
+
+#~ msgid "Did not find password with identity ‘%s’ in credentials"
+#~ msgstr "資格情報に識別子‘%s’のパスワードが見つかりませんでした。"
+
+#~ msgid "Windows Live"
+#~ msgstr "Windows Live"
+
+#~ msgid "Yahoo"
+#~ msgstr "Yahoo"
+
+#~ msgid "Expected status 200 when requesting name, instead got status %d (%s)"
+#~ msgstr ""
+#~ "name を要求した時に返されるステータスは 200 を期待していましたが、代わりに"
+#~ "受け取ったステータスは %d (%s) でした"
+
+#~ msgid ""
+#~ "Paste authorization code obtained from the <a href=\"%s\">authorization "
+#~ "page</a>:"
+#~ msgstr ""
+#~ "<a href=\"%s\">認証のページ</a>で得られた認証コードを入力してください:"
+
+#~ msgid "Paste token obtained from the <a href=\"%s\">authorization page</a>:"
+#~ msgstr ""
+#~ "<a href=\"%s\">認証のページ</a>で得られたトークンを入力してください:"
+
+#~ msgid "Time"
+#~ msgstr "時間"
+
+#~ msgid "Time to fire"
+#~ msgstr "起動させる時間"
+
+#~ msgid "Twitter"
+#~ msgstr "Twitter"
+
+#~ msgid "Failed to find Autodiscover element"
+#~ msgstr "自動検出エレメントの検出に失敗しました"
+
+#~ msgid "Failed to find Account element"
+#~ msgstr "Account 要素が見つかりませんでした"
+
+#~ msgid "Expected status 200 when requesting guid, instead got status %d (%s)"
+#~ msgstr ""
+#~ "guid を要求した時に返されるステータスは 200 を期待していましたが、代わりに"
+#~ "受け取ったステータスは %d (%s) でした"
+
+#~ msgid "Did not find imap-password with identity `%s' in credentials"
+#~ msgstr "資格情報に識別子 '%s' の IMAP パスワードが見つかりませんでした。"
+
+#~ msgid "Invalid imap-password with username `%s' (%s, %d): "
+#~ msgstr "ユーザー名 '%s' の IMAP パスワードが不正です (%s, %d): "
+
+#~ msgid "Did not find smtp-password with identity `%s' in credentials"
+#~ msgstr "資格情報に識別子 '%s' の SMTP パスワードが見つかりませんでした。"
+
+#~ msgid "Invalid smtp-password with username `%s' (%s, %d): "
+#~ msgstr "ユーザー名 '%s' の SMTP パスワードが不正です (%s, %d): "
+
+#~ msgid "An online account needs attention"
+#~ msgstr "オンラインアカウントの利用には注意が必要です"
+
+#~ msgid "Open Online Accounts..."
+#~ msgstr "オンラインアカウントを開く..."
+
+#~ msgid "Credentials not found in keyring (%s, %d): "
+#~ msgstr "キーリング (%s, %d) の中に証明書が見つかりませんでした: "
+
+#~ msgid "Error parsing response as JSON: "
+#~ msgstr "JSON からの応答の解析に失敗しました: "
+
+#~ msgid "Didn't find id member in JSON data"
+#~ msgstr "JSON データの中に id メンバーがありませんでした"
+
+#~ msgid "Didn't find email member in JSON data"
+#~ msgstr "JSON データの中に email メンバーがありませんでした"
+
+#~ msgid "Didn't find data member in JSON data"
+#~ msgstr "JSON データの中に data メンバーがありませんでした"
+
+#~ msgid "Didn't find access_token in non-JSON data"
+#~ msgstr "JSON 以外のデータの中に access_token がありませんでした"
+
+#~ msgid "Didn't find access_token in JSON data"
+#~ msgstr "JSON データの中に access_token がありませんでした"
+
+#~ msgid "Error storing credentials in keyring (%s, %d): "
+#~ msgstr "証明書をキーリングの (%s, %d) に保存できませんでした: "
+
+#~ msgid "Didn't find id_str member in JSON data"
+#~ msgstr "JSON データの中に id str メンバーがありませんでした"
+
+#~ msgid "Didn't find screen_name member in JSON data"
+#~ msgstr "JSON データの中に screen_name メンバーがありませんでした"
+
+#~ msgid "Didn't find account email member in JSON data"
+#~ msgstr "JSON データの中に email メンバーがありませんでした"
+
+#~ msgid "Didn't find guid member in JSON data"
+#~ msgstr "JSON データの中に guid メンバーがありませんでした"
+
+#~ msgid "Didn't find value member in JSON data"
+#~ msgstr "JSON データの中に value メンバーがありませんでした"
+
+#~ msgid "Error parsing usercard response as JSON: "
+#~ msgstr "JSON からの usercard 応答の解析に失敗しました: "
+
+#~ msgid "Didn't find profile member in JSON data"
+#~ msgstr "JSON データの中に profile メンバーがありませんでした"
+
+#~ msgid "Didn't find nickname member in JSON data"
+#~ msgstr "JSON データの中に nickname メンバーがありませんでした"
+
+#~ msgid "Domain Administrator Login"
+#~ msgstr "ドメイン管理者のログイン"
+
+#~ msgid ""
+#~ "In order to use this enterprise identity, the computer needs to be "
+#~ "enrolled in the domain. Please have your network administrator type their "
+#~ "domain password here."
+#~ msgstr ""
+#~ "この企業用の識別情報を使用する場合は、コンピューターをドメインに登録する必"
+#~ "要があります。ネットワーク管理者の方にドメイン用のパスワードを入力しても"
+#~ "らってください。"
+
+#~ msgid ""
+#~ "In order to use this enterprise identity, the computer needs to be "
+#~ "enrolled in the domain. Please have your network administrator type their "
+#~ "domain username here."
+#~ msgstr ""
+#~ "この企業用の識別情報を使用する場合は、コンピューターをドメインに登録する必"
+#~ "要があります。ネットワーク管理者の方にドメイン用のユーザー名を入力しても"
+#~ "らってください。"
+
+#~ msgid "No such domain or realm found"
+#~ msgstr "そのようなドメインやレルムは見つかりませんでした"
+
+#~ msgid "Cannot log in as %s at the %s domain"
+#~ msgstr "%s として %s ドメインにはログインできません"
+
+#~ msgid "Invalid password, please try again"
+#~ msgstr "無効なパスワードです、もう一度やり直してください"
+
+#~ msgid "Couldn't connect to the %s domain: %s"
+#~ msgstr "%s ドメインに接続できませんでした: %s"
+
+#~ msgid "New Microsoft Exchange Account"
+#~ msgstr "Microsoft Exchange の新しいアカウント"
+
+#~ msgid "New Enterprise Login (Kerberos)"
+#~ msgstr "新しい企業向けログイン (Kerberos)"
+
+#~ msgid "Add %s"
+#~ msgstr "%s を追加する"
+
+#~ msgid "Refresh %s"
+#~ msgstr "%s を更新する"
+
+#~ msgid "Email _Address"
+#~ msgstr "メールアドレス(_A)"
+
+#~ msgid "Didn't find username member in JSON data"
+#~ msgstr "JSON データの中に username メンバーが見つかりませんでした"
+
+#~ msgid "Didn't find name member in JSON data"
+#~ msgstr "JSON データの中に name メンバーが見つかりませんでした"
+
+#~ msgid "There is already an account for the identity %s"
+#~ msgstr "次の身元情報のアカウントは既に存在しています: %s"
+
+#~ msgid "Expected 200 for getting a Request Token, got %d (%s)"
+#~ msgstr ""
+#~ "リクエスト用のトークンの取得で返されるステータスは 200 を期待していました"
+#~ "が、受け取ったステータスは %d (%s) でした"
